@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+</head>
+<body>
+    <h1>Productos</h1>
+
+    <section>
+        <h2>Agregar</h2>
+        <form id="producto-form">
+            <div>
+                <label>
+                    Nombre
+                    <input id="nombre" name="nombre" required />
+                </label>
+            </div>
+            <div>
+                <label>
+                    Precio
+                    <input id="precio" name="precio" type="number" step="0.01" required />
+                </label>
+            </div>
+            <div>
+                <label>
+                    Stock
+                    <input id="stock" name="stock" type="number" step="1" required />
+                </label>
+            </div>
+            <button type="submit">Guardar</button>
+        </form>
+        <p id="msg"></p>
+    </section>
+
+    <section>
+        <h2>Listado</h2>
+        <button id="recargar" type="button">Recargar</button>
+        <ul id="productos"></ul>
+    </section>
+
+    <section>
+        <h2>Buscar por ID</h2>
+        <form id="buscar-form">
+            <label>
+                ID
+                <input id="buscar-id" type="number" step="1" required />
+            </label>
+            <button type="submit">Buscar</button>
+        </form>
+        <pre id="producto-encontrado"></pre>
+    </section>
+
+    <script src="getAll.js" defer></script>
+    <script src="Getbydb.js" defer></script>
+    <script src="post.js" defer></script>
+</body>
+</html>
